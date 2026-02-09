@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UNO Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>UNO Game</h1>
+
+<div id="game">
+    <div id="computer">
+        Computer Cards: <span id="computerCount"></span>
+    </div>
+
+    <div id="discardPile" class="card">Discard Pile</div>
+    <div id="deck" class="card" onclick="drawCard()">Deck</div>
+
+    <div id="playerCards"></div>
+</div>
+
+<div id="message"></div>
+<button onclick="startGame()">Restart Game</button>
+
+<script src="script.js"></script>
+</body>
+</html>
